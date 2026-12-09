@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const bgImage = document.getElementById("bg-image");
 
     // lista de dominios
-    const dominiosPermitidos = ["@colocolo.cl", "@duoc.cl", "@profesor.duoc.cl", "@gmail.com"];
+    const dominiosPermitidos = ["@colocolo.cl", "@albometrics.cl", "@gmail.com"];
 
     // escuchamos el evento cuando envian el formulario
     loginForm.addEventListener("submit", (e) => {
@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded", () => {
         
         if (email === "" || !dominioValido) {
             // inyectamos el mensaje y pintamos el input rojo
-            emailError.textContent = "Por favor, ingresa un correo corporativo válido (ej: @colocolo.cl o @duoc.cl).";
+            emailError.textContent = "Por favor, ingresa un correo corporativo válido (ej: @colocolo.cl o @albometrics.cl).";
             emailError.classList.remove("hidden");
             emailInput.classList.add("border-red-500", "bg-red-50");
             esValido = false;

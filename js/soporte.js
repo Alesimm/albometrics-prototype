@@ -24,7 +24,7 @@ document.addEventListener("submit", (e) => {
         [errNombre, errCorreo, errMotivo, errComentario, msjExito].forEach(msg => msg.classList.add("hidden"));
 
         let esValido = true;
-        const dominiosPermitidos = ["@colocolo.cl", "@duoc.cl", "@profesor.duoc.cl", "@gmail.com"];
+        const dominiosPermitidos = ["@colocolo.cl", "@albometrics.cl", "@gmail.com"];
 
         // validacion del nombre: que no este vacio y no pase de 100 caracteres
         const valNombre = nombre.value.trim();
@@ -39,7 +39,7 @@ document.addEventListener("submit", (e) => {
         const valCorreo = correo.value.trim();
         const dominioValido = dominiosPermitidos.some(dominio => valCorreo.endsWith(dominio));
         if (valCorreo === "" || !dominioValido) {
-            errCorreo.textContent = "Usa un correo válido (@colocolo.cl, @duoc.cl, @profesor.duoc.cl, @gmail.com).";
+            errCorreo.textContent = "Usa un correo válido (@colocolo.cl, @albometrics.cl, @gmail.com).";
             errCorreo.classList.remove("hidden");
             correo.classList.add("border-red-500", "bg-red-50");
             esValido = false;

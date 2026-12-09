@@ -1,9 +1,11 @@
-# CC Analytics - Frontend
+# AlboMetrics — Prototype (Legacy)
+
+> **Nota:** Este repositorio corresponde al prototipo inicial (Vanilla JS + Tailwind CSS) de **AlboMetrics**. La versión activa y evolucionada en React + Node.js vive en [`albometrics-web`](https://github.com/Alesimm/albometrics-web) y [`albometrics-api`](https://github.com/Alesimm/albometrics-api).
 
 ## El Contexto del Proyecto
 En el fútbol de alto rendimiento, la información suele estar fragmentada. El cuerpo técnico, el equipo médico y los analistas de datos manejan variables críticas en sistemas separados o planillas aisladas, lo que retrasa la toma de decisiones estratégicas. 
 
-CC Analytics nace para resolver este problema específico en el club Colo-Colo. El objetivo es unificar la pizarra táctica, el análisis de rendimiento individual, la gestión del plantel y el historial clínico en un único cerebro digital. Buscamos centralizar la inteligencia deportiva en una plataforma de acceso rápido, que permita al club gestionar sus recursos desde una interfaz unificada y altamente responsiva.
+AlboMetrics nace para resolver este problema específico en el club Colo-Colo. El objetivo es unificar la pizarra táctica, el análisis de rendimiento individual, la gestión del plantel y el historial clínico en un único cerebro digital. Buscamos centralizar la inteligencia deportiva en una plataforma de acceso rápido, que permita al club gestionar sus recursos desde una interfaz unificada y altamente responsiva.
 
 ## Nuestra Solución Técnica
 Para abordar este desafío, desarrollamos una plataforma web orientada a la velocidad y la escalabilidad. En esta primera fase de ingeniería, construimos la aplicación utilizando un stack fundamental (HTML5 semántico, Tailwind CSS y Vanilla JavaScript), pero aplicando la mentalidad arquitectónica de un framework moderno.
